@@ -150,11 +150,7 @@ export default function WhereIHaveWorked() {
 const CompaniesBar = ({ selectedJob, setSelectedJob, experiences }) => {
   const [barPosition, setBarPosition] = React.useState<Number>(-8);
   const selectedCompanyIndex = Math.max(0, experiences.findIndex(experience => experience.id === selectedJob));
-  const mobileColumnWeights = experiences.map((_, index) => {
-    if (index === 0) return 5;
-    if (index === 1) return 3;
-    return 2 * Math.pow(0.6, index - 2);
-  });
+  const mobileColumnWeights = experiences.map(() => 1);
   const mobileWeightTotal = mobileColumnWeights.reduce((total, weight) => total + weight, 0);
   const mobileColumnRatios = mobileColumnWeights.map(weight => (weight / mobileWeightTotal) * 100);
   const mobileColumnPositions = mobileColumnRatios.map((_, index) =>
@@ -172,8 +168,7 @@ const CompaniesBar = ({ selectedJob, setSelectedJob, experiences }) => {
           setBarPosition(barPositions[index]);
           setSelectedJob(experience.id);
         }}
-        className={`w-full text-[10px] xs:text-xs sm:text-sm text-center md:text-left rounded font-mono  
-             py-2 px-1 xs:py-3 xs:px-2 md:pl-6 md:px-4 md:w-44 min-w-0 duration-500 transition-all overflow-hidden
+        className={`flex h-16 w-full min-w-0 items-center justify-center rounded px-1 py-2 text-center font-mono text-[10px] duration-500 transition-all overflow-hidden xs:h-[68px] xs:px-2 xs:text-xs md:h-auto md:justify-start md:pl-6 md:pr-4 md:text-left md:text-sm md:w-44
              ${isSelected
             ? "liquid-glass liquid-glass--compact text-AATextPrimary font-semibold"
             : "text-AATextMuted hover:text-AAsecondary hover:bg-AASurface"
