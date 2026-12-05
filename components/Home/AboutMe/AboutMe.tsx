@@ -28,7 +28,7 @@ const AboutMe = forwardRef<HTMLDivElement, AboutMeProps>((props, ref) => {
         </div>
 
         {/* Paragraphs & Image */}
-        <GlassCard className="w-full flex flex-col lg:flex-row space-y-8 lg:space-y-0 lg:space-x-8 p-6 md:p-8">
+        <GlassCard className="w-full flex flex-col lg:flex-row-reverse space-y-8 lg:space-y-0 lg:space-x-8 p-6 md:p-8">
           {/* Image Section (Mobile and Tablet) */}
           <div className="relative flex h-48 w-full items-center justify-center lg:hidden md:h-64">
             <div className="absolute h-full w-48 translate-x-5 translate-y-5 rounded-xl border-2 border-gradient-to-br from-AAAccent to-AAsecondary shadow-lg shadow-AAsecondary/20 md:w-64"></div>
