@@ -111,7 +111,7 @@ Create a `.env` file in the project root to set any of these values.
 
 MIT License
 
-Copyright (c) 2026 Thamjid Mannarayil
+Copyright (c) 2027 Thamjid Mannarayil
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

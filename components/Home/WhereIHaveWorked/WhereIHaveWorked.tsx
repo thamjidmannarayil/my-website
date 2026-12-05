@@ -25,27 +25,31 @@ const experiences: WorkExperience[] = [
     date: "May 2025 - Present",
     url: "https://aqaryaid.com",
     tasks: [
-      {
-        text: "Architected and developed a microservices based enterprise CRM platform supporting sales pipeline management, workflow automation, role based access control & AI powered record summarization.",
-        keywords: ["Architected", "developed", "microservices", "CRM platform", "workflow automation", "AI powered", "record summarization"],
-      },
-      {
-        text: "Built a reusable AI service layer enabling automated resume screening, contextual chatbot responses, and intelligent record summarization across CRM and HRMS ecosystems.",
-        keywords: ["AI service layer", "automated resume screening", "contextual chatbot responses", "intelligent record summarization", "HRMS"],
-      },
-      {
-        text: "Designed and implemented a centralized Identity Service handling authentication, authorization, OAuth app whitelisting, and secure token based inter service communication.",
-        keywords: ["Identity Service", "authentication", "authorization", "OAuth app whitelisting", "secure token based", "inter service communication"],
-      },
-      {
-        text: "Implemented real time event driven architecture using Celery, Azure Service Bus, WebSockets, and Webhooks for asynchronous processing and responsive system behavior.",
-        keywords: ["real time event driven architecture", "Celery", "Azure Service Bus", "WebSockets", "Webhooks", "asynchronous processing"],
-      },
-      {
-        text: "Containerized and deployed distributed services using Docker ensuring secure, scalable, and production grade deployments.",
-        keywords: ["Containerized", "deployed distributed services", "Docker", "secure", "scalable", "production grade deployments"],
-      },
-    ],
+  {
+    text: "Developed a scalable, microservices-based enterprise CRM platform featuring dynamic modules, custom fields and layouts, advanced role-based access control, and configurable workflow automation.",
+    keywords: ["Developed", "microservices-based", "enterprise CRM platform", "dynamic modules", "custom fields", "layouts", "role-based access control", "workflow automation"],
+  },
+  {
+    text: "Integrated AI-powered capabilities across CRM and HRMS platforms, including LLM-based record summarization, semantic similarity search, automated resume and document parsing, and intelligent chatbots.",
+    keywords: ["AI-powered capabilities", "CRM and HRMS", "LLM-based record summarization", "semantic similarity search", "automated resume and document parsing", "intelligent chatbots"],
+  },
+  {
+    text: "Developed backend services for a comprehensive HRMS and Applicant Tracking System (ATS), supporting employee lifecycle management, attendance, leave management, recruitment, document management, and payroll workflows.",
+    keywords: ["backend services", "HRMS", "Applicant Tracking System (ATS)", "employee lifecycle management", "attendance", "leave management", "recruitment", "payroll workflows"],
+  },
+  {
+    text: "Designed and implemented a centralized Identity and Access Management (IAM) platform supporting multi-tenant architecture, JWT authentication, OAuth 2.0, Single Sign-On (SSO), Multi-Factor Authentication (MFA), granular RBAC, and gRPC-based service communication.",
+    keywords: ["Identity and Access Management (IAM)", "multi-tenant architecture", "JWT authentication", "OAuth 2.0", "Single Sign-On (SSO)", "Multi-Factor Authentication (MFA)", "granular RBAC", "gRPC"],
+  },
+  {
+    text: "Built asynchronous CRM data import services with intelligent field mapping, data validation, deduplication, and bulk record processing, supported by Celery, Redis, and row-level auditing.",
+    keywords: ["asynchronous CRM data import services", "intelligent field mapping", "data validation", "deduplication", "bulk record processing", "Celery", "Redis", "row-level auditing"],
+  },
+  {
+    text: "Developed a Python Extension Toolkit (CLI) to automate project scaffolding, local development, validation, and packaging of web extensions, microservices, and API integrations, while contributing to containerized deployments using Docker.",
+    keywords: ["Python Extension Toolkit (CLI)", "project scaffolding", "local development", "validation", "packaging", "web extensions", "microservices", "API integrations", "Docker", "containerized deployments"],
+  },
+],
   },
   {
     id: "Flycatch",

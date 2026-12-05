@@ -751,22 +751,18 @@ body {
 }
 
 .hero-tool-icon--linkedin {
-  --hero-icon-rotation: -14deg;
+  --hero-icon-rotation: -15deg;
   left: 0.06em;
 }
 
 .hero-tool-icon--code {
-  --hero-icon-rotation: 0deg;
+  --hero-icon-rotation: -15deg;
   left: 0.3em;
 }
 
 .hero-tool-icon--deploy {
-  --hero-icon-rotation: 42deg;
+  --hero-icon-rotation: -35deg;
   left: 0.3em;
-}
-
-.hero-tool-icon--deploy img {
-  transform: rotate(-42deg);
 }
 
 .hero-tool-icon:hover,

@@ -2,8 +2,8 @@ import React from "react";
 import { motion } from "../../../node_modules/framer-motion/dist/framer-motion";
 import GithubIcon from "../../Icons/GithubIcon";
 import LinkedinIcon from "../../Icons/LinkedinIcon";
-import InstagramIcon from "../../Icons/InstagramIcon";
-import YoutubeIcon from "../../Icons/YoutubeIcon";
+// import InstagramIcon from "../../Icons/InstagramIcon";
+import FigmaIcon from "../../Icons/FigmaIcon";
 import LinktreeIcon from "../../Icons/LinktreeIcon";
 
 const IconClickableWithAnimation = props => {
@@ -38,8 +38,10 @@ export default function SocialMediaEmail(props: { finishedLoading: boolean }) {
             <IconClickableWithAnimation Icon={GithubIcon} href={"https://github.com/thamjidmannarayil"} />
             {/* Linkedin icon */}
             <IconClickableWithAnimation Icon={LinkedinIcon} href={"https://www.linkedin.com/in/thamjid-mannarayil/"} />
+            {/* Figma Icon */}
+            <IconClickableWithAnimation Icon={FigmaIcon} href={"https://www.figma.com/@thamjidm"} />
             {/* Instagram Icon */}
-            <IconClickableWithAnimation Icon={InstagramIcon} href={"https://www.instagram.com/thamjid_mannarayil/"} />
+            {/* <IconClickableWithAnimation Icon={InstagramIcon} href={"https://www.instagram.com/thamjid_mannarayil/"} /> */}
             {/* Youtube Icon */}
             {/* <IconClickableWithAnimation Icon={YoutubeIcon} href={"https://www.youtube.com/@thamjid_m"} /> */}
           </div>
