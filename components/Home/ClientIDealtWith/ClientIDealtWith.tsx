@@ -241,7 +241,7 @@ export default function GlobeSection() {
                     </p>
                     <div className="flex flex-row space-x-4 items-center">
                         <div className="flex flex-col">
-                            <span className="text-AAsecondary font-bold text-2xl">4+</span>
+                            <span className="text-AAsecondary font-bold text-2xl">5+</span>
                             <span className="text-AATextMuted text-xs">Years Experience</span>
                         </div>
                         <div className="h-8 w-[1px] bg-AAsecondary/20"></div>

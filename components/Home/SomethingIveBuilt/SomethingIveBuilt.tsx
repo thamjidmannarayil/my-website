@@ -34,7 +34,7 @@ const projects: Project[] = [
     },
     technologies: ["Python/Flask", "PostgreSQL", "Celery", "RabbitMQ/Redis", "WebSocket", "Azure ServiceBus", "Docker"],
     githubUrl: "https://github.com/thamjidmannarayil",
-    externalUrl: "https://crm.aqaryone.com",
+    externalUrl: "https://crm.listone.ai",
   },
   {
     name: "ListHRMS",
@@ -47,7 +47,7 @@ const projects: Project[] = [
     },
     technologies: ["Flask", "PostgreSQL", "Celery", "AzureServiceBus/Redis", "NextJS", "Docker"],
     githubUrl: "https://github.com/thamjidmannarayil",
-    externalUrl: "https://people.aqaryone.com",
+    externalUrl: "https://people.listone.ai",
   },
   {
     name: "ListIdentity",
@@ -60,7 +60,7 @@ const projects: Project[] = [
     },
     technologies: ["Python/Flask", "PostgreSQL", "Celery", "RabbitMQ/Redis", "GRPC", "Azure BusService", "Docker"],
     githubUrl: "https://github.com/thamjidmannarayil",
-    externalUrl: "https://id.aqaryone.com/",
+    externalUrl: "https://id.listone.ai/",
   },
   {
     name: "Line Inn",
@@ -73,7 +73,7 @@ const projects: Project[] = [
     },
     technologies: ["Python/Django REST Framework", "PostgreSQL", "Celery", "RabbitMQ/Redis", "Flask-SocketIO", "Docker"],
     githubUrl: "https://github.com/thamjidmannarayil",
-    externalUrl: "https://lineinn.thamjidthachu.dev",
+    externalUrl: "https://lineinn.heythachu.dev",
   },
   {
     name: "The Quiet",
@@ -86,7 +86,7 @@ const projects: Project[] = [
     },
     technologies: ["Python/Django", "Next.js", "PostgreSQL", "Celery", "RabbitMQ/Redis", "Docker"],
     githubUrl: "https://github.com/thamjidmannarayil/the-quiet",
-    externalUrl: "https://resort.thamjidthachu.dev",
+    externalUrl: "https://resort.heythachu.dev",
   },
   {
     name: "App Console",
@@ -99,21 +99,21 @@ const projects: Project[] = [
     },
     technologies: ["Python/Flask", "Event Driven Architecture", "PostgreSQL", "Celery", "RabbitMQ/Redis", "Azure ServiceBus", "Docker"],
     githubUrl: "https://github.com/thamjidmannarayil",
-    externalUrl: "https://console.aqaryone.com",
+    externalUrl: "https://console.listone.ai",
   },
-  {
-    name: "API Gateway",
-    subtitle: "Internal Web Application.",
-    image: "/projects/aqaryrealestate.png",
-    imageSm: "/projects/aqaryrealestate-sm.jpg",
-    description: {
-      text: "Architected the List API Gateway as the central entry point for all List microservices. Built with Flask and Nginx, it manages routing, authentication, rate limiting, and service-level security. Integrated with the Identity Service for JWT validation and RBAC, featuring centralized logging and dynamic service discovery for high availability and scalability.",
-      keywords: ["List API Gateway", "central entry point", "List microservices", "Flask", "Nginx", "routing", "authentication", "rate limiting", "service-level security", "Identity Service", "JWT validation", "RBAC", "centralized logging", "dynamic service discovery", "high availability", "scalability"],
-    },
-    technologies: ["Python/Flask", "Docker"],
-    githubUrl: "https://github.com/thamjidmannarayil",
-    externalUrl: "https://aqaryaaid.com/",
-  },
+//   {
+//     name: "API Gateway",
+//     subtitle: "Internal Web Application.",
+//     image: "/projects/aqaryrealestate.png",
+//     imageSm: "/projects/aqaryrealestate-sm.jpg",
+//     description: {
+//       text: "Architected the List API Gateway as the central entry point for all List microservices. Built with Flask and Nginx, it manages routing, authentication, rate limiting, and service-level security. Integrated with the Identity Service for JWT validation and RBAC, featuring centralized logging and dynamic service discovery for high availability and scalability.",
+//       keywords: ["List API Gateway", "central entry point", "List microservices", "Flask", "Nginx", "routing", "authentication", "rate limiting", "service-level security", "Identity Service", "JWT validation", "RBAC", "centralized logging", "dynamic service discovery", "high availability", "scalability"],
+//     },
+//     technologies: ["Python/Flask", "Docker"],
+//     githubUrl: "https://github.com/thamjidmannarayil",
+//     externalUrl: "https://aqaryaid.com/",
+//   },
   {
     name: "Explore World",
     subtitle: "Travel and Tourism",
@@ -163,7 +163,7 @@ const projects: Project[] = [
     },
     technologies: ["Python/Django", "CMS", "PostgresSQL", "html/css", "Javascript", "Docker"],
     githubUrl: "https://github.com/flycatchinfotech/awaytogether-website",
-    externalUrl: "https://my.away2gether.com",
+    externalUrl: "https://www.myawaytogether.com/",
   },
   {
     name: "Redalion",

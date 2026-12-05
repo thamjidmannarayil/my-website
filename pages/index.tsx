@@ -29,7 +29,7 @@ export default function Home() {
 
   const meta = {
     title: "Thamjid Mannarayil  - Artificial Intelligence and Machine Learning Engineer",
-    description: `I've been working on Software development for more than 4 years. Get in touch with me to know more.`,
+    description: `I've been working on Software development for more than 5 years. Get in touch with me to know more.`,
     image: "/titofCercle.png",
     type: "website",
   };

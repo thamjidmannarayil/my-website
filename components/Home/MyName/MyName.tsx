@@ -122,28 +122,24 @@ const MyName: React.FC<MyNameProps> = props => {
         className="liquid-glass liquid-glass--overlay text-AATextMuted font-Inter text-sm md:text-lg sm:text-md mt-10 p-5 sm:p-7 tracking-wider leading-relaxed"
       >
         I&apos;m an <span className="text-AATextPrimary font-medium keyword-hover">AI-focused Python Developer</span> with over{" "}
-        <span className="text-AATextPrimary font-medium keyword-hover">4 years of experience</span> designing and building scalable web applications with{" "}
-        <span className="text-AATextPrimary font-medium keyword-hover">Django</span> and{" "}
-        <span className="text-AATextPrimary font-medium keyword-hover">Flask</span>.
-        <br className="3xl:block hidden" /> I bring a proven track record across{" "}
-        <span className="text-AATextPrimary font-medium keyword-hover">HR management</span>,{" "}
-        <span className="text-AATextPrimary font-medium keyword-hover">travel and hospitality</span>,{" "}
-        <span className="text-AATextPrimary font-medium keyword-hover">university registration and learning systems</span>, and{" "}
-        <span className="text-AATextPrimary font-medium keyword-hover">e-commerce</span>.
+        <span className="text-AATextPrimary font-medium keyword-hover">5 years of experience</span> building scalable backend systems and enterprise applications using{" "}
+        <span className="text-AATextPrimary font-medium keyword-hover">Python</span>,{" "}
+        <span className="text-AATextPrimary font-medium keyword-hover">Flask</span>, and{" "}
+        <span className="text-AATextPrimary font-medium keyword-hover">Django</span>.
+        <br className="3xl:block hidden" /> I&apos;ve worked on diverse platforms, including an enterprise{" "}
+        <span className="text-AATextPrimary font-medium keyword-hover">CRM with dynamic modules, workflow automation, and AI-powered features</span>, a comprehensive{" "}
+        <span className="text-AATextPrimary font-medium keyword-hover">HRMS with Applicant Tracking (ATS), resume parsing, and intelligent chatbots</span>, and a centralized{" "}
+        <span className="text-AATextPrimary font-medium keyword-hover">Identity and Access Management (IAM) platform</span> supporting OAuth 2.0, SSO, MFA, and role-based access control.
+        <br className="3xl:block hidden" /> My experience also includes building{" "}
+        <span className="text-AATextPrimary font-medium keyword-hover">asynchronous data import systems</span> with intelligent field mapping, validation, and deduplication, along with a{" "}
+        <span className="text-AATextPrimary font-medium keyword-hover">Python CLI developer toolkit</span> for scaffolding and packaging extensions, microservices, and API integrations.
         <br className="3xl:block hidden" /> Currently working as an{" "}
-        <span className="text-AATextPrimary font-medium keyword-hover">AI/ML Engineer</span>, I integrate intelligent systems like{" "}
-        <span className="text-AATextPrimary font-medium keyword-hover">resume parsing</span> and{" "}
-        <span className="text-AATextPrimary font-medium keyword-hover">ATS optimization</span> to deliver{" "}
-        <span className="text-AATextPrimary font-medium keyword-hover">data-driven solutions</span>.
+        <span className="text-AATextPrimary font-medium keyword-hover">AI/ML Engineer</span>, I focus on integrating{" "}
+        <span className="text-AATextPrimary font-medium keyword-hover">LLM-powered capabilities</span>, semantic search, and intelligent automation into real-world business applications.
         <br className="3xl:block hidden" /> I&apos;m passionate about{" "}
         <span className="text-AATextPrimary font-medium keyword-hover">clean architecture</span>,{" "}
-        <span className="text-AATextPrimary font-medium keyword-hover">microservices</span>, and crafting applications that balance{" "}
-        <span className="text-AATextPrimary font-medium keyword-hover">performance</span> and{" "}
-        <span className="text-AATextPrimary font-medium keyword-hover">maintainability</span>.
-        <br className="3xl:block hidden" /> I thrive on{" "}
-        <span className="text-AATextPrimary font-medium keyword-hover">challenging projects</span> that push the boundaries of{" "}
-        <span className="text-AATextPrimary font-medium keyword-hover">innovation</span> and create{" "}
-        <span className="text-AATextPrimary font-medium keyword-hover">meaningful impact</span>.
+        <span className="text-AATextPrimary font-medium keyword-hover">microservices</span>,{" "}
+        <span className="text-AATextPrimary font-medium keyword-hover">event-driven systems</span>, and building reliable, maintainable software that solves meaningful business problems.
       </motion.h3>
       <motion.div
         initial={{ y: 10, opacity: 0 }}
