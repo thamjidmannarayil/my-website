@@ -10,7 +10,7 @@ interface AboutMeProps {
 
 const AboutMe = forwardRef<HTMLDivElement, AboutMeProps>((props, ref) => {
   const technologies = [
-    ["Python", "SQL", "JavaScript", "Django, Flask & FastAPI", "NextJS"],
+    ["Python", "SQL", "JavaScript", "Django, Flask & FastAPI", "NextJS(basics)"],
     ["Azure & AWS", "Docker & Nginx", "Microservices Architecture", "Event-Driven Systems (Celery, Redis)", "System Design & OAuth"],
   ];
 
