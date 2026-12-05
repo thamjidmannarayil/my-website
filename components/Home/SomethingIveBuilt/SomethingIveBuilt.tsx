@@ -158,8 +158,8 @@ const projects: Project[] = [
     image: "/projects/away2gether.png",
     imageSm: "/projects/away2gether-sm.jpg",
     description: {
-      text: "I solely developed the backend of a hospitality platform using Django, Django CMS, and PostgreSQL. The platform enhanced user experience through interactive elements built with AJAX and JavaScript. I also ensured scalability and data integrity, laying the foundation for future enhancements.",
-      keywords: ["hospitality platform", "Django", "Django CMS", "PostgreSQL", "user experience", "interactive elements", "AJAX", "JavaScript", "scalability", "data integrity", "enhancements"],
+      text: "I solely developed the backend of a hospitality platform using Django CMS, and PostgreSQL. The platform enhanced user experience through interactive elements built with AJAX and JavaScript. I also ensured scalability and data integrity, laying the foundation for future enhancements.",
+      keywords: ["hospitality platform", "Django CMS", "PostgreSQL", "user experience", "interactive elements", "AJAX", "JavaScript", "scalability", "data integrity", "enhancements"],
     },
     technologies: ["Python/Django", "CMS", "PostgresSQL", "html/css", "Javascript", "Docker"],
     githubUrl: "https://github.com/flycatchinfotech/awaytogether-website",

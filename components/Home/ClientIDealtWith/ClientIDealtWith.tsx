@@ -148,27 +148,34 @@ export function GlobeCanvas({
         let globe: { destroy: () => void } | null = null
 
         const startGlobe = async () => {
-            const { default: createGlobe } = await import("cobe")
-            if (cancelled) return
+            try {
+                const { default: createGlobe } = await import("cobe")
+                if (cancelled) return
 
-            const pixelRatio = Math.min(window.devicePixelRatio || 1, 1.5)
-            const renderSize = Math.round(width * pixelRatio)
+                const pixelRatio = Math.min(window.devicePixelRatio || 1, 1.5)
+                const renderSize = Math.round(width * pixelRatio)
 
-            globe = createGlobe(canvas, {
-                ...config,
-                devicePixelRatio: pixelRatio,
-                width: renderSize,
-                height: renderSize,
-                markerColor,
-                onRender: (state) => {
-                    if (pointerInteracting.current === null) phi.current += 0.005
-                    state.phi = phi.current + rs.get()
-                    state.width = renderSize
-                    state.height = renderSize
-                },
-            })
+                globe = createGlobe(canvas, {
+                    ...config,
+                    devicePixelRatio: pixelRatio,
+                    width: renderSize,
+                    height: renderSize,
+                    markerColor,
+                    onRender: (state) => {
+                        if (pointerInteracting.current === null) phi.current += 0.005
+                        state.phi = phi.current + rs.get()
+                        state.width = renderSize
+                        state.height = renderSize
+                    },
+                })
 
-            canvas.style.opacity = "1"
+                canvas.style.opacity = "1"
+            } catch (error) {
+                if (!cancelled) {
+                    canvas.style.opacity = "0"
+                    console.error("Unable to load the interactive globe.", error)
+                }
+            }
         }
 
         startGlobe()
