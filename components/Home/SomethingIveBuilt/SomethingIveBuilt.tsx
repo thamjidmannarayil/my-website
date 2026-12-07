@@ -163,7 +163,7 @@ const projects: Project[] = [
     },
     technologies: ["Python/Django", "Django Rest Framework", "PostgresSQL", "Docker", "Celery/Redis"],
     githubUrl: "https://github.com/flycatchinfotech/al-maarefa-backend",
-    externalUrl: "https://my.um.edu.sa/",
+    externalUrl: "https://um.edu.sa/",
   },
   {
     name: "Away2gether",
